@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+PM-202401,Pothole,Standard,"The description identifies a pothole issue by mentioning ""large pothole"".",
+PM-202402,Pothole,Urgent,"The description identifies a pothole issue by mentioning ""deep pothole"".",
+PM-202406,Flooding,Standard,"The description identifies a flooding issue by mentioning ""underpass flood"".",
+PM-202408,Other,Standard,"Multiple categories (Drain Blockage, Flooding) apply equally to the description.",NEEDS_REVIEW
+PM-202410,Streetlight,Standard,"The description identifies a streetlight issue by mentioning ""consecutive streetlight"".",
+PM-202411,Streetlight,Urgent,"The description identifies a streetlight issue by mentioning ""streetlight flickering"".",
+PM-202413,Other,Standard,"Multiple categories (Waste, Flooding) apply equally to the description.",NEEDS_REVIEW
+PM-202418,Noise,Standard,"The description identifies a noise issue by mentioning ""playing music"".",
+PM-202419,Road Damage,Standard,"The description identifies a road damage issue by mentioning ""surface crack"".",
+PM-202420,Pothole,Urgent,"The description identifies a pothole issue by mentioning ""hole cover"".",
+PM-202427,Flooding,Standard,"The description identifies a flooding issue by mentioning ""approach flood"".",
+PM-202428,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+PM-202430,Other,Standard,"Multiple categories (Heritage Damage, Streetlight) apply equally to the description.",NEEDS_REVIEW
+PM-202433,Waste,Standard,"The description identifies a waste issue by mentioning ""bulk waste"".",
+PM-202446,Other,Urgent,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW

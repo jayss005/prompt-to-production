@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+KM-202401,Other,Standard,"Multiple categories (Heritage Damage, Streetlight) apply equally to the description.",NEEDS_REVIEW
+KM-202402,Heritage Damage,Standard,"The description identifies a heritage damage issue by mentioning ""historic tram"".",
+KM-202405,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+KM-202409,Pothole,Standard,"The description identifies a pothole issue by mentioning ""of pothole"".",
+KM-202410,Pothole,Standard,"The description identifies a pothole issue by mentioning ""pothole causing"".",
+KM-202411,Pothole,Standard,"The description identifies a pothole issue by mentioning ""deep pothole"".",
+KM-202415,Drain Blockage,Standard,"The description identifies a drain blockage issue by mentioning ""complex drain"".",
+KM-202418,Other,Standard,"Multiple categories (Waste, Heat Hazard, Flooding) apply equally to the description.",NEEDS_REVIEW
+KM-202421,Pothole,Urgent,"The description identifies a pothole issue by mentioning ""pit"".",
+KM-202422,Road Damage,Standard,"The description identifies a road damage issue by mentioning ""road surface"".",
+KM-202426,Heritage Damage,Standard,"The description identifies a heritage damage issue by mentioning ""heritage residential"".",
+KM-202430,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+KM-202434,Heritage Damage,Standard,"The description identifies a heritage damage issue by mentioning ""heritage stone"".",
+KM-202436,Streetlight,Standard,"The description identifies a streetlight issue by mentioning ""darkness for"".",
+KM-202438,Heritage Damage,Standard,"The description identifies a heritage damage issue by mentioning ""in heritage"".",

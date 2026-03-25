@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+AM-202401,Road Damage,Standard,"The description identifies a road damage issue by mentioning ""tarmac surface"".",
+AM-202402,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+AM-202405,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+AM-202406,Heat Hazard,Standard,"The description identifies a heat hazard issue by mentioning ""in heat"".",
+AM-202407,Other,Urgent,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+AM-202410,Pothole,Standard,"The description identifies a pothole issue by mentioning ""pothole on"".",
+AM-202414,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+AM-202417,Other,Standard,"Multiple categories (Waste, Heritage Damage) apply equally to the description.",NEEDS_REVIEW
+AM-202421,Noise,Standard,"The description identifies a noise issue by mentioning ""club music"".",
+AM-202424,Road Damage,Standard,"The description identifies a road damage issue by mentioning ""road surface"".",
+AM-202429,Road Damage,Standard,"The description identifies a road damage issue by mentioning ""walk surface"".",
+AM-202431,Heritage Damage,Standard,"The description identifies a heritage damage issue by mentioning ""heritage concern"".",
+AM-202435,Heat Hazard,Standard,"The description identifies a heat hazard issue by mentioning ""storing heat"".",
+AM-202444,Other,Standard,"Multiple categories (Waste, Flooding) apply equally to the description.",NEEDS_REVIEW
+AM-202445,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW

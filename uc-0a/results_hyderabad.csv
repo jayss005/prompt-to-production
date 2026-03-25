@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+GH-202401,Flooding,Urgent,"The description identifies a flooding issue by mentioning ""underpass flood"".",
+GH-202402,Other,Standard,"Multiple categories (Drain Blockage, Flooding) apply equally to the description.",NEEDS_REVIEW
+GH-202406,Other,Standard,"Multiple categories (Waste, Drain Blockage) apply equally to the description.",NEEDS_REVIEW
+GH-202407,Drain Blockage,Standard,"The description identifies a drain blockage issue by mentioning ""drain blocked"".",
+GH-202410,Pothole,Standard,"The description identifies a pothole issue by mentioning ""pothole"".",
+GH-202411,Pothole,Urgent,"The description identifies a pothole issue by mentioning ""pothole swallowed"".",
+GH-202412,Pothole,Urgent,"The description identifies a pothole issue by mentioning ""6 pothole"".",
+GH-202417,Other,Standard,"Multiple categories (Waste, Heritage Damage, Flooding, Heat Hazard) apply equally to the description.",NEEDS_REVIEW
+GH-202420,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+GH-202422,Other,Urgent,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+GH-202424,Other,Standard,"Multiple categories (Streetlight, Flooding) apply equally to the description.",NEEDS_REVIEW
+GH-202428,Waste,Standard,"The description identifies a waste issue by mentioning ""market waste"".",
+GH-202432,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
+GH-202448,Other,Standard,"Multiple categories (Drain Blockage, Flooding) apply equally to the description.",NEEDS_REVIEW
+GH-202438,Other,Standard,The description does not match any predefined taxonomy with high confidence.,NEEDS_REVIEW
